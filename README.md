@@ -37,10 +37,6 @@ A generic register file (`reg_file`) was built from `simple_register_load` regis
 
 ![Block diagram](screenshots/part1_blockdiagram.png)
 
-**Demo video:**
-
-[![Demo Video](screenshots/part1_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
-
 ## Part 2 – Accumulator
 A 4-bit accumulator was built from the provided `adder_subtractor` and a register with load and reset. It was verified with a self-checking testbench and implemented on the FPGA (`accumulator_application`).
 
@@ -54,4 +50,4 @@ A 4-bit accumulator was built from the provided `adder_subtractor` and a registe
 
 **Demo video:**
 
-[![Demo Video](screenshots/part2_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
+[![Demo Video](screenshots/part2_demo_thumbnail.png)](https://github.com/user-attachments/assets/d9d38952-cc26-4b05-bc91-cb8026fb39f1)
